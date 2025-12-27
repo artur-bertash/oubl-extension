@@ -1,0 +1,1 @@
+A chrome extension for project [Oubl](https://github.com/artur-bertash/Oubl). it listens to custom events and sends requests on localhost port 8765 which is the port [Ankiconnect](https://github.com/amikey/anki-connect) uses. 
